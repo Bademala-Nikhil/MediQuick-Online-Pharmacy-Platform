@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌞 LIGHT MODE */
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+}
+
+/* 🌙 DARK MODE */
+.dark {
+  --bg: #000000;
+  --text: #f1f5f9;
+}
+
+/* 🌍 GLOBAL BACKGROUND */
+html, body {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* 🔥 APPLY DARK MODE TO ALL LAYOUT ELEMENTS */
+.dark body,
+.dark main,
+.dark section,
+.dark nav,
+.dark footer,
+.dark div {
+  background-color: #000000 !important;
+}
+
+/* 🚫 DO NOT AFFECT IMAGES / MEDIA */
+.dark img,
+.dark video,
+.dark svg,
+.dark canvas {
+  background-color: transparent !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+/* ✨ OPTIONAL: enhance image visibility */
+.dark img {
+  filter: brightness(0.95) contrast(1.05);
+}
+
+/* 🔥 TEXT FIX (ALL TEXT VISIBLE) */
+.dark * {
+  color: var(--text) !important;
+}
+
+/* 🔗 LINKS */
+.dark a {
+  color: #22c55e !important;
+}
+
+/* 🔥 BUTTONS (keep green theme) */
+.dark button {
+  background-color: #16a34a !important;
+  color: white !important;
+}
+
+/* 🔥 INPUTS */
+.dark input,
+.dark textarea {
+  background-color: #020617 !important;
+  color: white !important;
+  border: 1px solid #334155;
+}
+
+/* 🔥 PLACEHOLDER */
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* OPTIONAL: smooth UI */
+* {
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
